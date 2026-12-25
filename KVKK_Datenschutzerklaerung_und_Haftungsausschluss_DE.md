@@ -1,67 +1,83 @@
 # Datenschutzerklärung, KVKK-Aufklärung und Haftungsausschluss
 
-> Dieses Dokument ist die vollständige deutsche Erklärung zu den Datenverarbeitungspraktiken und Haftungsbeschränkungen der Anwendung Vancrone. Letzte Aktualisierung: 15. Oktober 2026.
+> Dieses Dokument ist die vollständige deutsche Erklärung zu den Datenverarbeitungspraktiken und Haftungsbeschränkungen der Anwendung Varkeep. Letzte Aktualisierung: 25. Dezember 2026.
+
+**Versionshinweis:** Varkeep hieß früher Vancrone. Dieses Dokument beschreibt Version 1.2.0 und neuer. Version 1.1.7 und älter haben die Internetberechtigung und enthalten Google Firebase Crashlytics: Bei einem Fehler werden Stacktrace, Gerätemodell, Android- und App-Version, eine zufällige Installationskennung und der Zeitpunkt des Fehlers zur Fehlerbehebung automatisch erhoben und an Google (Google Ireland Limited / Google LLC) übermittelt, das auch Server im Ausland betreibt; sie werden 90 Tage gespeichert und enthalten Ihre Einträge nicht. In diesen Versionen können Sie dies unter Einstellungen > Info mit dem Schalter für Absturzberichte ausschalten; mit dem Update auf 1.2.0 endet diese Erhebung vollständig.
 
 ## Zweck dieses Dokuments
 
-Diese Datenschutzerklärung erfolgt gemäß Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten Nr. 6698 („KVKK“), den Artikeln 13–14 der Datenschutz-Grundverordnung der Europäischen Union („DSGVO“) sowie anwendbaren internationalen Datenschutzvorschriften, um Sie über die Verarbeitung personenbezogener Daten im Zusammenhang mit der mobilen Anwendung Vancrone zu informieren.
+Diese Datenschutzerklärung erfolgt gemäß Artikel 10 des türkischen Gesetzes zum Schutz personenbezogener Daten Nr. 6698 („KVKK“), den Artikeln 13–14 der Datenschutz-Grundverordnung der Europäischen Union („DSGVO“) sowie anwendbaren internationalen Datenschutzvorschriften, um Sie über die Verarbeitung personenbezogener Daten im Zusammenhang mit der mobilen Anwendung Varkeep zu informieren.
 
 ## 1. Identität des Verantwortlichen und Umfang der Verantwortung
 
-Verantwortlicher: Der unabhängige Entwickler der Anwendung Vancrone, hierin als „Entwickler“ bezeichnet. Verifizierte Angaben zum Herausgeber sind auf der Google Play Store-Seite von Vancrone einsehbar.
+Verantwortlicher: Ömer Faruk SAĞLAM (natürliche Person, unabhängiger Entwickler der Anwendung Varkeep; in diesem Dokument „Entwickler“).
 
 Kontakt: vancrone.app@gmail.com
 
-Umfang der Verantwortung: Der Entwickler ist ausschließlich für die nachfolgend beschriebenen begrenzten Daten verantwortlich: Absturzberichte, In-App-Kaufdaten (falls Käufe eingeführt werden) und Nachrichten, die Sie über das Feedback-Formular in der App senden. Ihre Garantieeinträge, Rechnungen, Tresordateien und Fotos verbleiben ausschließlich im lokalen Offline-Speicher Ihres eigenen Geräts. Über das Storage Access Framework (SAF) exportierte verschlüsselte Sicherungsdateien (.vcb) verbleiben vollständig in dem von Ihnen gewählten Dateiverzeichnis. Der Entwickler betreibt für diese Inhalte weder Benutzerkonten noch Cloud-Datenbanken oder Remote-Server, hat keinen Zugriff darauf und ist NICHT der Verantwortliche für Ihre lokalen Benutzerinhalte.
+Umfang der Verantwortung: Der Entwickler ist ausschließlich für die nachfolgend beschriebenen begrenzten Daten verantwortlich: Nachrichten, die Sie per Feedback-E-Mail senden, und die damit übermittelten Angaben. Ihre Garantie-, Service-, Dokument- und Fristeneinträge, Rechnungen, Tresordateien und Fotos verbleiben ausschließlich im lokalen Offline-Speicher Ihres eigenen Geräts. Über das Storage Access Framework (SAF) exportierte verschlüsselte Sicherungsdateien (.vcb) verbleiben vollständig in dem von Ihnen gewählten Dateiverzeichnis. Der Entwickler betreibt für diese Inhalte weder Benutzerkonten noch Cloud-Datenbanken oder Remote-Server, hat keinen Zugriff darauf und ist NICHT der Verantwortliche für Ihre lokalen Benutzerinhalte.
 
 ## 2. Welche Daten verarbeitet werden und zu welchem Zweck
 
-Die Bestands-, Rechnungs-, Garantie- und Finanzverfolgungsdaten von Vancrone („Benutzerinhalte“) werden lokal auf Ihrem Gerät verarbeitet, um Ihnen die grundlegenden Funktionen offline (Offline-First-Architektur) bereitzustellen. Der Entwickler empfängt, speichert oder verarbeitet diese Benutzerinhalte zu keinem Zeitpunkt remote.
+Die Bestands-, Rechnungs-, Garantie-, Dokument- und Fristendaten von Varkeep („Benutzerinhalte“) werden lokal auf Ihrem Gerät verarbeitet, um Ihnen die grundlegenden Funktionen offline (Offline-First-Architektur) bereitzustellen. Der Entwickler empfängt, speichert oder verarbeitet diese Benutzerinhalte zu keinem Zeitpunkt remote.
 
 Im Zusammenhang mit der App werden folgende begrenzte Datenkategorien verarbeitet:
 
-- Absturzdiagnosen (Google Firebase Crashlytics): Stacktrace, Gerätemodell, Android-Version, App-Version, eine zufällige Installationskennung und der Zeitpunkt des Fehlers, um Stabilitätsprobleme zu erkennen und zu beheben. Diese Daten sind pseudonym: Sie werden nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft und enthalten keine Benutzerinhalte.
-- Kauf- und Lizenzdaten (Google Play-Abrechnung): Die aktuelle Version bietet keine In-App-Käufe an und verbindet sich nicht mit der Google Play-Abrechnung; es werden daher keine Kaufdaten verarbeitet. Werden optionale Pro-/Business-Upgrades eingeführt, werden Bestell- und Kaufstatusinformationen verarbeitet, um die gekauften Funktionen bereitzustellen; Zahlungsdaten verarbeitet ausschließlich Google, und diese Erklärung wird vorher aktualisiert.
+- Absturzdiagnosen (KEINE ab v1.2.0): Google Firebase Crashlytics wurde vollständig aus der App entfernt. Die App enthält kein Drittanbieter-Absturzbericht- oder Analyse-SDK.
 - Feedback-Nachrichten (nur wenn Sie eine senden): Ihre Nachricht, die E-Mail-Adresse, von der Sie sie senden, Gerätehersteller und -modell, Android-Version, App-Version und der Sendezeitpunkt, um Ihnen zu antworten und das gemeldete Problem zu beheben.
 
-Die aktuelle Version der App zeigt keine Werbung an und enthält das Google AdMob SDK nicht. Sollte Werbung eingeführt werden, wird diese Erklärung vor der betreffenden Veröffentlichung aktualisiert.
+Die App zeigt keine Werbung an, bietet keine In-App-Käufe an und verarbeitet dafür keine Daten.
+
+Kamera und Mikrofon: Fotos, Dokumentenscans und Beweisvideos entstehen nur, wenn Sie sie starten, und bleiben auf Ihrem Gerät. Tippen Sie auf „Einsprechen“, wandelt die geräteinterne Erkennung von Android Ihre Sprache in Text um; der Ton wird nicht aufgezeichnet, nicht gespeichert und weder an den Entwickler noch ins Ausland übermittelt. Auf Telefonen ohne geräteinterne Erkennung ist die Spracheingabe aus.
 
 ## 3. Erhebungsmethode und Rechtsgrundlage
 
-Erhebungsmethode: Absturzberichte werden während der Nutzung der App über die integrierte Bibliothek Firebase Crashlytics automatisch von Ihrem Endgerät erhoben (falls Käufe eingeführt werden, Kaufdaten über die Google Play-Abrechnung). Feedback-Nachrichten werden nur empfangen, wenn Sie sich entscheiden, aus Ihrer eigenen E-Mail-App eine E-Mail an die Adresse des Entwicklers (vancrone.app@gmail.com) zu senden; die App selbst übermittelt sie nicht.
+Erhebungsmethode: Feedback-Nachrichten werden elektronisch und teilweise automatisiert direkt bei Ihnen erhoben, wenn Sie sich entscheiden, aus Ihrer eigenen E-Mail-App eine E-Mail an vancrone.app@gmail.com zu senden. Die App selbst übermittelt sie nicht. Die App enthält keine Absturzbericht- oder Analysebibliothek; Diagnosedaten werden nicht automatisch erhoben.
 
-Rechtsgrundlage nach DSGVO / KVKK: Absturzdiagnosen erfolgen auf Grundlage des berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO – Gewährleistung einer funktionsfähigen, fehlerfreien und sicheren Anwendung). Kaufdaten werden zur Vertragserfüllung verarbeitet (Art. 6 Abs. 1 lit. b DSGVO). Feedback-Nachrichten werden auf Grundlage des berechtigten Interesses an der Beantwortung Ihrer Anfrage verarbeitet. Sollte personalisierte Werbung eingeführt werden, stützt sie sich auf Ihre ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).
+Rechtsgrundlage: Feedback-Nachrichten werden aufgrund des berechtigten Interesses des Entwicklers verarbeitet, Ihre Anfrage zu beantworten und das gemeldete Problem zu beheben, sofern Ihre Grundrechte und Grundfreiheiten nicht beeinträchtigt werden (Art. 5 Abs. 2 lit. f KVKK; Art. 6 Abs. 1 lit. f DSGVO). Keine Verarbeitung stützt sich auf eine Einwilligung.
 
 ## 4. Empfänger und Weitergabe von Daten
 
-Ihre Daten können an Google Ireland Limited / Google LLC und deren verbundene Unternehmen übermittelt werden, die als Auftragsverarbeiter für Firebase Crashlytics, die Google Play-Abrechnung sowie Gmail (Support-Postfach des Entwicklers) fungieren. Die Anwendung nutzt keine Google Drive API und sendet Ihre Benutzerinhalte an keinen Server. Wir verkaufen keine personenbezogenen Daten und übermitteln Ihre Benutzerinhalte an niemanden – da wir sie niemals erhalten.
+Die App selbst übermittelt Ihre Daten an niemanden; sie hat keine Internetberechtigung. Da Ihre Benutzerinhalte den Entwickler nie erreichen, können sie auch nicht an Dritte weitergegeben oder verkauft werden. Ihre Inhalte verlassen Ihr Gerät nur, wenn Sie sie exportieren, teilen, sichern oder per QR senden, und nur an das von Ihnen gewählte Ziel.
+
+- Feedback-E-Mails: Schreiben Sie uns, wird Ihre Nachricht bei dem E-Mail-Anbieter gespeichert, der das Support-Postfach des Entwicklers betreibt (Gmail: Google Ireland Limited / Google LLC), ausschließlich um die Korrespondenz aufzubewahren und Ihnen antworten zu können.
+- Google Play und Google Play-Dienste: Den Dokumenten- und QR-Scanner, das nur für Chinesisch oder Japanisch geladene Texterkennungsmodell und das Bewertungsfenster stellt Google in einem eigenen Prozess und zu eigenen Bedingungen bereit. Google kann dabei begrenzte Geräte- und Diagnosedaten verarbeiten; diese enthalten weder Ihre Bilder noch Ihre Texte und erreichen den Entwickler nicht.
 
 ## 5. Grenzüberschreitende Datenübermittlung
 
-Die in Abschnitt 4 genannten Empfänger (insbesondere die Google-Infrastruktur) können Absturz-, Kauf- und Feedback-Daten außerhalb Ihres Wohnsitzlandes, einschließlich in den Vereinigten Staaten, verarbeiten. Derartige Übermittlungen erfolgen auf Grundlage von Standardvertragsklauseln (SCC), Angemessenheitsbeschlüssen, soweit anwendbar des EU-US Data Privacy Framework oder sonstigen nach Kapitel V der DSGVO bzw. Artikel 9 des KVKK anerkannten Garantien.
+Die App selbst übermittelt keine Daten ins Ausland. Wenn Sie uns eine E-Mail schreiben, wird Ihre Nachricht im Gmail-Postfach des Entwicklers gespeichert, also auf der Infrastruktur von Google, deren Server sich außerhalb Ihres Landes (einschließlich der USA) befinden können; das Schutzniveau dort ist möglicherweise nicht gleichwertig. Dies beschränkt sich auf gelegentliche, von Ihnen begonnene Korrespondenz und auf das, was Sie schreiben. Wenn Sie das nicht möchten, senden Sie keine E-Mail: Alle Funktionen der App stehen auch ohne Kontakt zu uns zur Verfügung. Für Daten, die Google Play und die Google Play-Dienste verarbeiten, gelten die Bedingungen von Google.
 
 ## 6. Speicherdauer
 
 - Lokal auf Ihrem Gerät gespeicherte Benutzerinhalte verbleiben dort, bis Sie diese löschen, die Option „Alle Daten löschen“ in den Einstellungen ausführen oder die Anwendung deinstallieren.
-- Absturzdiagnosen werden von Firebase Crashlytics 90 Tage lang gespeichert.
-- Kauf- und Lizenzdaten werden von Google über Ihr Google Play-Konto verwaltet und so lange gespeichert, wie es für die Bereitstellung Ihrer Lizenz erforderlich ist.
+- Ab v1.2.0 enthält die App kein Absturzbericht-SDK; die App speichert keine Absturzdiagnosen.
 - Feedback-Nachrichten werden nur so lange aufbewahrt, wie es zur Beantwortung und Lösung des gemeldeten Problems erforderlich ist.
 
 ## 7. Ihre Rechte und direkte Kontrolle
 
-Gemäß KVKK (Art. 11) und DSGVO (Art. 15–21) haben Sie das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie das Recht, der Verarbeitung auf Grundlage berechtigter Interessen zu widersprechen.
+Nach Artikel 11 KVKK können Sie sich an den Entwickler wenden, um:
 
-WICHTIGER HINWEIS: Da Vancrone keine zentralen Benutzerkonten oder Datenbanken führt, liegt die vollständige und unmittelbare Kontrolle über Ihre Benutzerinhalte (Rechnungen, Garantien, Fotos) direkt bei Ihnen. Sie können Einträge jederzeit direkt in der App bearbeiten oder löschen bzw. alle Garantieeinträge samt Anhängen und mit dem Thermobeleg-Retter gespeicherten Bildern über Einstellungen > „Alle Daten löschen“ unwiderruflich entfernen. Absturzberichte können Sie jederzeit unter Einstellungen > Über > „Absturzberichte“ abschalten; dies ist der direkteste Weg, dieser Verarbeitung zu widersprechen. Solange der Schalter aus ist, werden keine Absturzberichte gesendet und noch auf dem Gerät wartende Berichte gelöscht; zuvor gesendete Berichte werden für den in Abschnitt 6 genannten Zeitraum aufbewahrt. Die aktuelle Version erfasst Ihre Werbe-ID nicht.
+- zu erfahren, ob Ihre personenbezogenen Daten verarbeitet werden, und gegebenenfalls Auskunft darüber zu verlangen,
+- den Zweck der Verarbeitung und die zweckgemäße Verwendung zu erfahren,
+- zu erfahren, an welche Dritten im In- oder Ausland die Daten übermittelt werden,
+- die Berichtigung unvollständiger oder unrichtiger Daten zu verlangen,
+- die Löschung oder Vernichtung unter den Voraussetzungen von Art. 7 KVKK zu verlangen,
+- zu verlangen, dass Berichtigung, Löschung oder Vernichtung den Dritten mitgeteilt wird, an die die Daten übermittelt wurden,
+- einem für Sie nachteiligen Ergebnis zu widersprechen, das ausschließlich auf automatisierter Analyse beruht,
+- Ersatz des Schadens zu verlangen, der durch rechtswidrige Verarbeitung entsteht.
+
+Soweit die DSGVO für Sie gilt, haben Sie außerdem die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch nach Art. 15–21.
+
+WICHTIGER HINWEIS: Da Varkeep keine zentralen Benutzerkonten oder Datenbanken führt, liegt die vollständige und unmittelbare Kontrolle über Ihre Benutzerinhalte (Rechnungen, Garantien, Fotos) direkt bei Ihnen. Sie können Einträge jederzeit direkt in der App bearbeiten oder löschen bzw. alle Garantie-, Service-, Dokument- und Fristeneinträge samt Anhängen und mit dem Thermobeleg-Retter gespeicherten Bildern über Einstellungen > „Alle Daten löschen“ unwiderruflich entfernen. Die aktuelle Version erfasst Ihre Werbe-ID nicht.
 
 ## 8. Ausübung Ihrer Rechte und Reaktionszeiten
 
-Vancrone wird von einem einzelnen, unabhängigen Entwickler ohne geschäftliches Callcenter oder Vollzeit-Supportteam entwickelt und gewartet.
+Varkeep wird von einem einzelnen, unabhängigen Entwickler ohne geschäftliches Callcenter oder Vollzeit-Supportteam entwickelt und gewartet.
 
-Bei Fragen zu Ihren Rechten können Sie eine Nachricht an vancrone.app@gmail.com senden. Da der Entwickler über keinerlei technischen Zugriff auf Ihre lokalen Gerätedaten verfügt, können Anfragen zur Wiederherstellung verlorener lokaler Daten oder zur Fernlöschung von Inhalten technisch nicht erfüllt werden. Da Absturzberichte pseudonym sind, kann der Entwickler möglicherweise nicht feststellen, welche Einträge Sie betreffen. Der Entwickler bemüht sich, eingegangene Nachrichten im Rahmen der persönlichen Verfügbarkeit und Entwicklungskapazitäten nach Treu und Glauben zu prüfen; bitte berücksichtigen Sie jedoch, dass bei aktiven Entwicklungsphasen erhebliche Verzögerungen bei der Beantwortung auftreten können.
+Um diese Rechte auszuüben, schreiben Sie an vancrone.app@gmail.com; die übrigen Wege nach dem türkischen Kommuniqué über Anträge an den Verantwortlichen stehen Ihnen ebenfalls offen. Ihr Antrag wird so schnell wie möglich, spätestens innerhalb von 30 Tagen, kostenlos abgeschlossen; verursacht die Bearbeitung zusätzliche Kosten, kann der vom türkischen Ausschuss für den Schutz personenbezogener Daten festgelegte Tarif gelten. Wird Ihr Antrag abgelehnt, ist die Antwort unzureichend oder bleibt sie fristgerecht aus, können Sie sich innerhalb von 30 Tagen nach Kenntnis der Antwort, in jedem Fall innerhalb von 60 Tagen nach Antragstellung, beim Ausschuss beschweren. Da der Entwickler keinen technischen Zugriff auf Ihre lokalen Inhalte hat, kann er Einträge oder verlorene Sicherungen nicht aus der Ferne einsehen, löschen oder wiederherstellen. Allgemeine Supportanfragen und Vorschläge werden in angemessener Zeit beantwortet.
 
 ## 9. Hinweis zur Unterscheidung von „Information“ und „Einwilligung“
 
-Diese Datenschutzerklärung erfüllt unsere Pflicht, Sie über die Datenverarbeitung zu informieren – sie stellt an sich keine Einholung einer Einwilligung dar. Die aktuelle Version der App verarbeitet keine Daten auf Grundlage einer Einwilligung. Sollte eine einwilligungspflichtige Verarbeitung eingeführt werden (z. B. personalisierte Werbung), wird Ihre Einwilligung vor Beginn dieser Verarbeitung gesondert in der App eingeholt.
+Diese Datenschutzerklärung erfüllt unsere Pflicht, Sie über die Datenverarbeitung zu informieren – sie stellt an sich keine Einholung einer Einwilligung dar. Die aktuelle Version der App verarbeitet keine Daten auf Grundlage einer Einwilligung.
 
 ## 10. Zuständige Aufsichtsbehörden
 
