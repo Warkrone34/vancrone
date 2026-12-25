@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
     <title>Vancrone | Garanti ve fiş takip uygulaması</title>
-    <script src="/assets/theme-init.js?v=514f02a4"></script>
-    <link rel="stylesheet" href="/assets/site.css?v=8cd444b6">
+    <script src="/assets/theme-init.js?v=dcae5af9"></script>
+    <link rel="stylesheet" href="/assets/site.css?v=0701546b">
     <meta name="description" content="Vancrone, fiş ve garanti belgelerini Android telefonunda saklar, internetsiz çalışır ve garanti bitmeden hatırlatır. Google Play&#x27;de ücretsiz.">
     <meta name="author" content="Solnod Interactive">
     <meta name="publisher" content="Solnod Interactive">
@@ -88,9 +88,32 @@
     <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png?v=2">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
     <style>
-        #mainContent:not(:has(> .cv, > .soon-page)) { padding-top: clamp(56px, 4vw, 64px); }
+        #mainContent:not(:has(> .cv)) { padding-top: clamp(56px, 4vw, 64px); }
         /* Yasal bağlantılar mobilde de görünsün (sitenin mobil kuralı .vancrone-actions içindeki ikinci düğmeyi gizler) */
         .legal-nav { display: flex; flex-wrap: wrap; gap: 12px; }
+        .vancrone-arch-section > .legal-nav { margin-top: 16px; }
+        .app-status--line + .vancrone-actions { margin-top: 16px; }
+        #motopusula { min-height: 62vh; }
+        /* PROJE SAYFALARI ORTAK DÜZENİ: tanıtım > (film) > ekranlar > özellik kartları > yasal belgeler, hepsi tek kutuda */
+        .vancrone-hero-grid + .vancrone-gallery-box, .vancrone-arch-section + .vancrone-gallery-box { margin: 36px 0 0; }
+        .vancrone-arch-section > .vancrone-arch-grid { margin-bottom: 0; }
+        .vancrone-arch-grid--two { grid-template-columns: repeat(2, 1fr); }
+        .vancrone-shot-thumb { height: auto; aspect-ratio: 9 / 16; }
+        .page-glyph { display: grid; place-items: center; width: 196px; aspect-ratio: 1; border-radius: 44px; border: 1px solid var(--accent-border); background: var(--accent-subtle); color: var(--accent-base); font: 700 5rem/1 var(--font-brand); }
+        .page-glyph svg { width: 48%; }
+        .game-film { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 16px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle); background: #0b0b0d; }
+        /* Yatay ekran görüntüleri (DropNod, SOLENTA) */
+        .shots-wide .vancrone-shot-card { flex: 0 0 min(440px, 78vw); }
+        .shots-wide .vancrone-shot-thumb { aspect-ratio: 16 / 9; }
+        @media (min-width: 881px) {
+            .shots-wide .vancrone-gallery-track { width: 100%; }
+            .shots-wide .vancrone-shot-card { flex: 1 1 0; min-width: 0; }
+        }
+        @media (max-width: 768px) {
+            .vancrone-arch-section:last-child { margin-bottom: 40px; }
+            .page-glyph { width: 52px; border-radius: 12px; font-size: 1.5rem; }
+            #motopusula .vancrone-actions .btn { display: inline-flex; }
+        }
     </style>
 </head>
 <body>
@@ -157,6 +180,24 @@
                                     <span class="dropdown-badge">ANDROID • PC</span>
                                 </div>
                                 <small class="dropdown-item-desc" data-i18n="dropdownDropnodDesc">Telefon ve PC arası dosya aktarımı</small>
+                            </div>
+                            <svg class="dropdown-item-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+
+                        <a href="/#bloktash" class="dropdown-item">
+                            <div class="dropdown-item-icon vancrone-icon">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3h12v12H3zM18 3h3v3h-3zM18 10.500h3v3h-3zM18 18h3v3h-3zM10.500 18h3v3h-3zM3 18h3v3H3z"/>
+                                </svg>
+                            </div>
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-top">
+                                    <strong class="dropdown-item-title">Bloktash</strong>
+                                    <span class="dropdown-badge">ANDROID</span>
+                                </div>
+                                <small class="dropdown-item-desc" data-i18n="dropdownBloktashDesc">Blok bulmaca oyunu</small>
                             </div>
                             <svg class="dropdown-item-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="9 18 15 12 9 6"></polyline>
@@ -320,17 +361,14 @@
             <span data-i18n="flagshipBadge">Android</span>
         </div>
 
-        <!-- 1. HAREKETLİ (3D TILT) TANITIM VE MİMARİ KARTI -->
-        <div class="vancrone-showcase-box tilt-card">
-            <div class="card-shine"></div>
-            <!-- Üst Tanıtım & Kimlik Alanı -->
+        <div class="vancrone-showcase-box">
             <div class="vancrone-hero-grid">
                 <div class="vancrone-details">
                     <div class="vancrone-studio-badge">
                         <img src="/assets/img/solnod.webp" alt="Solnod Interactive Logo">
-                        <span>Solnod Interactive • Google Play</span>
+                        <span>Solnod Interactive</span>
                     </div>
-                    <h3 class="vancrone-title" data-i18n="flagshipTitle">Vancrone: Garanti &amp; Takip</h3>
+                    <h2 class="vancrone-title" data-i18n="flagshipTitle">Vancrone: Garanti &amp; Takip</h2>
                     <p class="vancrone-lead" data-i18n="flagshipDesc">Vancrone, fişlerini, garanti sürelerini ve seri numaralarını Android telefonunda saklar. Kayıtlar AES-256 (SQLCipher) ile şifreli bir veritabanında durur, uygulama internetsiz çalışır ve garanti bitmeden bildirim gönderir.</p>
                     <div class="vancrone-actions">
                         <a href="https://play.google.com/store/apps/details?id=com.omerfrs.vancrone" target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-i18n="btnPlay">Google Play'de aç</a>
@@ -342,9 +380,90 @@
                 </div>
             </div>
 
-            <!-- Mimari & Mühendislik Disiplinleri -->
+            <div class="vancrone-gallery-box" id="vancroneGallery">
+                <div class="vancrone-gallery-header-row">
+                    <div>
+                        <h3 class="vancrone-subheading" data-i18n="dnGalleryHeading">Ekranlar</h3>
+                        <p class="vancrone-subdesc" data-i18n="dnGalleryDesc">Uygulama ekran görüntüleri (Büyütmek için tıklayın)</p>
+                    </div>
+                    <div class="gallery-nav-controls">
+                        <button class="gallery-nav-arrow" id="vancronePrevBtn" type="button" aria-label="Önceki Görsel">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <button class="gallery-nav-arrow" id="vancroneNextBtn" type="button" aria-label="Sonraki Görsel">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="vancrone-gallery-outer">
+                    <div class="vancrone-gallery-wrapper" id="vancroneGalleryWrapper">
+                        <div class="vancrone-gallery-track">
+                            <div class="vancrone-shot-card" data-title="Garanti ve fiş takibi">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-1.webp" data-full="/assets/img/vancrone/shot-1-full.webp" width="450" height="800" alt="Vancrone ana ekranı: ürün listesi ve kalan garanti süreleri" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Garanti &amp; Fatura Takibi</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+
+                            <div class="vancrone-shot-card" data-title="Garanti Özeti">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-2.webp" data-full="/assets/img/vancrone/shot-2-full.webp" width="450" height="800" alt="Vancrone garanti özeti ekranı" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Garanti Özeti</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+
+                            <div class="vancrone-shot-card" data-title="Araçlar">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-3.webp" data-full="/assets/img/vancrone/shot-3-full.webp" width="450" height="800" alt="Vancrone araçlar ekranı: fiş kurtarma, PDF dışa aktarma ve çevrimdışı QR aktarımı" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Gelişmiş Araç Kiti &amp; Filtreler</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+
+                            <div class="vancrone-shot-card" data-title="Ürün ayrıntısı">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-4.webp" data-full="/assets/img/vancrone/shot-4-full.webp" width="450" height="800" alt="Vancrone ürün ayrıntısı ekranı" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Ayrıntılı Ürün &amp; Belge Profili</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+
+                            <div class="vancrone-shot-card" data-title="Temalar">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-5.webp" data-full="/assets/img/vancrone/shot-5-full.webp" width="450" height="800" alt="Vancrone tema ayarları ekranı" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Özelleştirilebilir Temalar</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+
+                            <div class="vancrone-shot-card" data-title="Bitiş hatırlatmaları">
+                                <div class="vancrone-shot-thumb">
+                                    <img src="/assets/img/vancrone/shot-6.webp" data-full="/assets/img/vancrone/shot-6-full.webp" width="450" height="800" alt="Vancrone garanti bitiş hatırlatması tanıtım ekranı" loading="lazy">
+                                </div>
+                                <div class="vancrone-shot-info">
+                                    <div class="vancrone-shot-title">Bitiş Hatırlatmaları</div>
+                                    <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <div class="vancrone-arch-section">
-                <h4 class="vancrone-subheading" data-i18n="vancroneTechHeading">Mimari ve mühendislik</h4>
+                <h3 class="vancrone-subheading" data-i18n="vancroneTechHeading">Mimari ve mühendislik</h3>
                 <p class="vancrone-subdesc">Uygulamanın arkasındaki teknik kararlar.</p>
                 <div class="vancrone-arch-grid">
                     <div class="vancrone-arch-card">
@@ -391,87 +510,12 @@
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- 2. AYRI DEDICATED GOOGLE PLAY MAĞAZA VİTRİNİ (Sabit, Sarsıntısız, Rahat Kaydırılabilir) -->
-        <div class="vancrone-gallery-box" id="vancroneGallery">
-            <div class="vancrone-gallery-header-row">
-                <div>
-                    <h4 class="vancrone-subheading" data-i18n="vancroneGalleryHeading">Uygulama ekranları</h4>
-                    <p class="vancrone-subdesc" data-i18n="vancroneGalleryDesc">Büyütmek için dokun</p>
-                </div>
-                <div class="gallery-nav-controls">
-                    <button class="gallery-nav-arrow" id="vancronePrevBtn" type="button" aria-label="Önceki Görsel">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-                    </button>
-                    <button class="gallery-nav-arrow" id="vancroneNextBtn" type="button" aria-label="Sonraki Görsel">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                    </button>
-                </div>
-            </div>
-            <div class="vancrone-gallery-outer">
-                <div class="vancrone-gallery-wrapper" id="vancroneGalleryWrapper">
-                    <div class="vancrone-gallery-track">
-                        <div class="vancrone-shot-card" data-title="Garanti ve fiş takibi">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-1.webp" data-full="/assets/img/vancrone/shot-1-full.webp" width="450" height="800" alt="Vancrone ana ekranı: ürün listesi ve kalan garanti süreleri" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Garanti &amp; Fatura Takibi</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-
-                        <div class="vancrone-shot-card" data-title="Garanti Özeti">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-2.webp" data-full="/assets/img/vancrone/shot-2-full.webp" width="450" height="800" alt="Vancrone garanti özeti ekranı" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Garanti Özeti</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-
-                        <div class="vancrone-shot-card" data-title="Araçlar">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-3.webp" data-full="/assets/img/vancrone/shot-3-full.webp" width="450" height="800" alt="Vancrone araçlar ekranı: fiş kurtarma, PDF dışa aktarma ve çevrimdışı QR aktarımı" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Gelişmiş Araç Kiti &amp; Filtreler</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-
-                        <div class="vancrone-shot-card" data-title="Ürün ayrıntısı">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-4.webp" data-full="/assets/img/vancrone/shot-4-full.webp" width="450" height="800" alt="Vancrone ürün ayrıntısı ekranı" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Ayrıntılı Ürün &amp; Belge Profili</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-
-                        <div class="vancrone-shot-card" data-title="Temalar">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-5.webp" data-full="/assets/img/vancrone/shot-5-full.webp" width="450" height="800" alt="Vancrone tema ayarları ekranı" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Özelleştirilebilir Temalar</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-
-                        <div class="vancrone-shot-card" data-title="Bitiş hatırlatmaları">
-                            <div class="vancrone-shot-thumb">
-                                <img src="/assets/img/vancrone/shot-6.webp" data-full="/assets/img/vancrone/shot-6-full.webp" width="450" height="800" alt="Vancrone garanti bitiş hatırlatması tanıtım ekranı" loading="lazy">
-                            </div>
-                            <div class="vancrone-shot-info">
-                                <div class="vancrone-shot-title">Bitiş Hatırlatmaları</div>
-                                <span class="vancrone-shot-zoom">Büyütmek için tıkla &oplus;</span>
-                            </div>
-                        </div>
-                    </div>
+            <div class="vancrone-arch-section">
+                <h3 class="vancrone-subheading" data-i18n="dnDocsHeading">Yasal Belgeler</h3>
+                <div class="legal-nav">
+                    <a href="https://github.com/Warkrone34/vancrone/blob/main/Gizlilik_Politikasi_ve_Veri_Guvenligi_TR.md" data-href-tr="https://github.com/Warkrone34/vancrone/blob/main/Gizlilik_Politikasi_ve_Veri_Guvenligi_TR.md" data-href-en="https://github.com/Warkrone34/vancrone/blob/main/Privacy_Policy_and_Data_Security_EN.md" data-href-de="https://github.com/Warkrone34/vancrone/blob/main/Datenschutzerklaerung_und_Datensicherheit_DE.md" data-href-ja="https://github.com/Warkrone34/vancrone/blob/main/Privacy_Policy_and_Data_Security_JA.md" data-href-zh="https://github.com/Warkrone34/vancrone/blob/main/Privacy_Policy_and_Data_Security_ZH.md" data-href-es="https://github.com/Warkrone34/vancrone/blob/main/Politica_de_Privacidad_y_Seguridad_de_Datos_ES.md" target="_blank" rel="noopener noreferrer nofollow" class="btn btn-outline" data-i18n="dnPrivacyBtn">Gizlilik Politikası</a>
+                    <a href="https://github.com/Warkrone34/vancrone/blob/main/Kullanim_Kosullari_TOS_TR.md" data-href-tr="https://github.com/Warkrone34/vancrone/blob/main/Kullanim_Kosullari_TOS_TR.md" data-href-en="https://github.com/Warkrone34/vancrone/blob/main/Terms_of_Service_TOS_EN.md" data-href-de="https://github.com/Warkrone34/vancrone/blob/main/Nutzungsbedingungen_TOS_DE.md" data-href-ja="https://github.com/Warkrone34/vancrone/blob/main/Riyou_Kiyaku_TOS_JA.md" data-href-zh="https://github.com/Warkrone34/vancrone/blob/main/Fuwu_Tiaokuan_TOS_ZH.md" data-href-es="https://github.com/Warkrone34/vancrone/blob/main/Terminos_de_Servicio_TOS_ES.md" target="_blank" rel="noopener noreferrer nofollow" class="btn btn-outline" data-i18n="dnTermsBtn">Kullanım Koşulları</a>
                 </div>
             </div>
         </div>
@@ -649,7 +693,7 @@
         <button class="lightbox-nav-btn next" id="lightboxNext" aria-label="Sonraki Görsel" type="button">&rsaquo;</button>
     </div>
 
-    <script src="/assets/i18n.js?v=d0f6aacd" defer></script>
-    <script src="/assets/site.js?v=88329af9" defer></script>
+    <script src="/assets/i18n.js?v=816d1481" defer></script>
+    <script src="/assets/site.js?v=4c120c30" defer></script>
 </body>
 </html>
